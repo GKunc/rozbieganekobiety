@@ -18,7 +18,7 @@
 
 - [Strona główna]({{SITE_URL}}/): {{PAGE_TITLE}}
 - [Oferta i cennik]({{SITE_URL}}/oferta/): treningi grupowe i indywidualne
-- [Obozy biegowe dla kobiet]({{SITE_URL}}/obozy/): program, poprzednie edycje, pytania o wyjazdy
+- [Obozy biegowe dla kobiet]({{SITE_URL}}/warsztaty/): program, poprzednie edycje, pytania o wyjazdy
 - [O nas]({{SITE_URL}}/o-nas/): trenerka Magdalena Kunc i misja grupy
 - [Galeria]({{SITE_URL}}/galeria/): zdjęcia z treningów i obozów
 - [Kontakt]({{SITE_URL}}/kontakt/): zapisy na treningi, telefon, e-mail
