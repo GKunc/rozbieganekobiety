@@ -37,7 +37,7 @@ live in `site.config.json`, not here: the build puts them into every page. This 
 
 ## Proof (real only)
 - Testimonials (from the current site, no names; all about the camp):
-  - "Dzięki obozowi nie tylko poprawiłam formę, ale też poznałam niesamowite osoby. Czułam wsparcie na każdym kroku!"
+  - "Dzięki warsztatom biegowym nie tylko poprawiłam formę, ale też poznałam niesamowite osoby. Czułam wsparcie na każdym kroku!"
   - "To były najlepsze dni w roku! Fantastyczna atmosfera, świetne treningi i ogromna dawka motywacji. Polecam każdej kobiecie!"
   - "Profesjonalne podejście, malownicze trasy i czas tylko dla mnie. Wyjechałam pełna energii i inspiracji do dalszego biegania!"
 - Numbers / results: none given.
